@@ -14631,7 +14631,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1912111437_Lelon-VZT101M1VTR-0606_C249982.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/KNSCHA-RT100UF35V90RV0102/C3445235"
 			(at 28.194 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -14653,7 +14653,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C249982"
+		(property "LCSC" "C3445235"
 			(at 30.734 77.47 0)
 			(hide yes)
 			(show_name no)
